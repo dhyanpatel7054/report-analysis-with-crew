@@ -1,0 +1,10 @@
+streamlit
+crewai 
+crewai-tools
+google-generativeai
+python-dotenv
+langchain_community
+pdfplumber
+langchain_google_genai
+pdfplumber 
+langchain_groq
